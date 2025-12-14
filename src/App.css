@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+/* Root container - UNCHANGED */
+#root {
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+
+/* Rest of your CSS below (unchanged except moved import) */
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(-45deg, #dfe9f3, #a1c4fd, #c2e9fb, #fbc2eb);
+  background-size: 400% 400%;
+  animation: gradientBG 18s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Heading */
+h1 {
+  font-size: 3.2rem;
+  margin-bottom: 20px;
+  color: #fff;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.35);
+  animation: fadeIn 1.2s ease forwards;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Start button */
+.start-button {
+  padding: 20px 40px;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  color: #fff;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.35);
+}
+
+.start-button:hover {
+  transform: scale(1.12);
+  box-shadow: 0px 14px 30px rgba(0,0,0,0.45);
+}
+
+/* Back button */
+.back-button {
+  width: 100%;
+  max-width: 520px;
+  padding: 18px 26px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(12px);
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.15);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.back-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Glassmorphism card */
+.card {
+  padding: 2.2em;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(18px);
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow: 0px 10px 35px rgba(0,0,0,0.2);
+  width: 100%;
+  margin: 1.2em 0;
+  text-align: center;
+  color: #000;
+  transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 16px 40px rgba(0,0,0,0.25);
+}
+
+/* Quiz buttons */
+.card button {
+  padding: 22px 26px;
+  margin: 14px 0;
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #fff;
+  transition: transform 0.25s, box-shadow 0.25s;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.25);
+}
+
+.card button:hover {
+  transform: scale(1.07);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.35);
+}
+
+/* Category buttons */
+.category-button {
+  padding: 22px 26px;
+  margin: 14px 0;
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #fff;
+  transition: transform 0.25s, box-shadow 0.25s;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.25);
+}
+
+.category-button:hover {
+  transform: scale(1.07);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.35);
+}
+
+/* Category list layout */
+.category-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+/* Logo hover effects */
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
